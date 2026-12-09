@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO On-Page Básico & Avançado -->
+    <title>Jardinagem JK | Poda, Capina e Limpeza de Terrenos no Rio Grande do Sul</title>
+    <meta name="description" content="Serviços profissionais de jardinagem, poda de árvores, capina, roçagem e limpeza de terrenos no Rio Grande do Sul. Serviço rápido, remoção de lixo verde e Cartão Fidelidade. Peça seu orçamento pelo WhatsApp!">
+    <meta name="keywords" content="jardinagem, poda de árvores, limpeza de terreno, capina, roçagem, jardineiro Rio Grande do Sul, Jardinagem JK, Jardinagem JK Doce, manutenção de jardim">
+    <meta name="author" content="Jardinagem JK Doce">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jardinagem JK | Seu Jardim Sempre Limpo, Bem Cuidado e Valorizado">
+    <meta property="og:description" content="Poda, limpeza de terreno, capina e jardinagem completa no Rio Grande do Sul com remoção de lixo verde e Cartão Fidelidade.">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            950: '#0D241A',
+                            900: '#1B4332', // Verde-floresta principal
+                            800: '#2D6A4F', // Verde-esmeralda
+                            600: '#40916C', // Verde-claro vibrante
+                            500: '#52B788',
+                            100: '#D8F3DC',
+                            50:  '#F8FAF9'  // Off-white / Creme suave
+                        },
+                        amber: {
+                            500: '#F59E0B',
+                            600: '#D97706', // Destaque Cartão Fidelidade
+                            700: '#B45309'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos Customizados -->
+    <style>
+        /* Gradiente natural sofisticado */
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #2D6A4F 0%, #1B4332 55%, #0D241A 100%);
+        }
+
+        /* Padrão sutil de folhas no fundo */
+        .leaf-pattern {
+            background-image: radial-gradient(#40916C 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        /* Animação suave no botão flutuante do WhatsApp */
+        @keyframes pulse-green {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        .whatsapp-float {
+            animation: pulse-green 2.2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-forest-50 text-slate-800 font-sans antialiased selection:bg-forest-800 selection:text-white">
+
+    <!-- =====================================================================
+         1. CABEÇALHO (HEADER FIXO E RESPONSIVO)
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-emerald-900/10 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo com suporte a logo.png e Fallback SVG elegante -->
+            <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+                <div class="relative w-12 h-12 rounded-2xl bg-forest-900 flex items-center justify-center overflow-hidden shadow-md border border-forest-600/30 group-hover:scale-105 transition-transform">
+                    <img src="logo.png" 
+                         alt="Logotipo Jardinagem JK" 
+                         class="w-full h-full object-cover"
+                         onerror="this.style.display='none'; document.getElementById('logo-fallback').classList.remove('hidden');">
+                    
+                    <!-- Fallback SVG caso logo.png ainda não esteja na pasta -->
+                    <div id="logo-fallback" class="hidden flex items-center justify-center w-full h-full text-emerald-300">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display text-xl font-extrabold text-forest-900 tracking-tight leading-none group-hover:text-forest-600 transition-colors">
+                        Jardinagem <span class="text-forest-600">JK</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                        Rio Grande do Sul
+                    </span>
+                </div>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-700" aria-label="Navegação Principal">
+                <a href="#inicio" class="hover:text-forest-600 transition-colors">Início</a>
+                <a href="#beneficios" class="hover:text-forest-600 transition-colors">Benefícios</a>
+                <a href="#servicos" class="hover:text-forest-600 transition-colors">Serviços</a>
+                <a href="#fidelidade" class="hover:text-amber-600 transition-colors flex items-center gap-1">
+                    <i class="fa-solid fa-star text-amber-500 text-xs"></i> Cartão Fidelidade
+                </a>
+                <a href="#depoimentos" class="hover:text-forest-600 transition-colors">Depoimentos</a>
+                <a href="#contato" class="hover:text-forest-600 transition-colors">Contato</a>
+            </nav>
+
+            <!-- Botão CTA Principal no Header -->
+            <div class="hidden sm:flex items-center">
+                <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o%20ou%20pedir%20um%20or%C3%A7amento." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3 px-5 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Agendar pelo WhatsApp</span>
+                </a>
+            </div>
+
+            <!-- Botão Menu Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden text-forest-900 p-2.5 rounded-xl hover:bg-forest-100/60 focus:outline-none" aria-label="Abrir menu de navegação">
+                <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Menu Dropdown Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#inicio" class="mobile-link block py-2.5 px-3 rounded-lg text-slate-700 font-semibold hover:bg-forest-50 hover:text-forest-800">Início</a>
+            <a href="#beneficios" class="mobile-link block py-2.5 px-3 rounded-lg text-slate-700 font-semibold hover:bg-forest-50 hover:text-forest-800">Benefícios</a>
+            <a href="#servicos" class="mobile-link block py-2.5 px-3 rounded-lg text-slate-700 font-semibold hover:bg-forest-50 hover:text-forest-800">Serviços</a>
+            <a href="#fidelidade" class="mobile-link block py-2.5 px-3 rounded-lg text-amber-700 font-semibold bg-amber-50/70">
+                <i class="fa-solid fa-award mr-1.5 text-amber-600"></i> Cartão Fidelidade
+            </a>
+            <a href="#depoimentos" class="mobile-link block py-2.5 px-3 rounded-lg text-slate-700 font-semibold hover:bg-forest-50 hover:text-forest-800">Depoimentos</a>
+            <a href="#contato" class="mobile-link block py-2.5 px-3 rounded-lg text-slate-700 font-semibold hover:bg-forest-50 hover:text-forest-800">Contato</a>
+            <div class="pt-2">
+                <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o%20ou%20pedir%20um%20or%C3%A7amento." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-4 rounded-xl text-center flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Agendar pelo WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================================
+             2. HERO SECTION (COM IMAGEM CONTEXTUAL DE JARDINAGEM E ALTO CONTRASTE)
+        ====================================================================== -->
+        <section id="inicio" class="relative hero-gradient text-white overflow-hidden py-16 sm:py-24 lg:py-28">
+            <!-- Imagem de Fundo Contextual (Jardim bem cuidado / Gramado e Paisagismo) -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1920&q=80" 
+                     alt="Jardim exuberante com gramado aparado, arbustos podados e paisagismo bem cuidado pela Jardinagem JK" 
+                     class="w-full h-full object-cover object-center opacity-40 mix-blend-luminosity scale-105"
+                     onerror="this.style.display='none';">
+                <!-- Overlay em Gradiente Verde-Floresta para leitura perfeita e profundidade -->
+                <div class="absolute inset-0 bg-gradient-to-r from-forest-950/95 via-forest-900/85 to-forest-900/70"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-forest-950/90 via-transparent to-forest-950/50"></div>
+            </div>
+
+            <!-- Detalhes visuais orgânicos sutis -->
+            <div class="absolute inset-0 leaf-pattern opacity-10 pointer-events-none z-0"></div>
+            <div class="absolute -top-24 -right-24 w-96 h-96 bg-forest-500/20 rounded-full blur-3xl pointer-events-none z-0"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none z-0"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Coluna Esquerda: Headline, Subtítulo e CTAs -->
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-emerald-200 shadow-sm">
+                            <i class="fa-solid fa-location-dot text-emerald-400"></i>
+                            <span>Atendimento Ágil em Todo o Rio Grande do Sul</span>
+                        </div>
+
+                        <h1 class="font-display text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.12] drop-shadow-sm">
+                            Seu Jardim Sempre Limpo, Bem Cuidado e <span class="text-emerald-300">Valorizado</span>
+                        </h1>
+
+                        <p class="text-base sm:text-xl text-emerald-50/95 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+                            Especialistas em <strong>poda, capina, roçagem e limpeza completa de terrenos</strong> no Rio Grande do Sul. Deixamos o seu quintal ou lote impecável, com recolhimento do lixo verde e benefícios exclusivos no nosso Cartão Fidelidade.
+                        </p>
+
+                        <!-- Botões de Chamada para Ação -->
+                        <div class="pt-3 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20sem%20compromisso." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-forest-950 font-extrabold text-base sm:text-lg py-4 px-8 rounded-2xl shadow-xl shadow-black/30 transition-all flex items-center justify-center gap-3 transform hover:-translate-y-1">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                <span>Solicitar Orçamento no WhatsApp</span>
+                            </a>
+
+                            <a href="#servicos" 
+                               class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-semibold py-4 px-6 rounded-2xl border border-white/25 backdrop-blur-md transition-all text-center">
+                                Conhecer Serviços
+                            </a>
+                        </div>
+
+                        <!-- Badges de Confiança -->
+                        <div class="pt-6 grid grid-cols-3 gap-3 sm:gap-6 border-t border-white/15 max-w-xl mx-auto lg:mx-0">
+                            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center lg:text-left">
+                                <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center flex-shrink-0 border border-emerald-400/20">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-white">Serviço Rápido</p>
+                                    <p class="text-xs text-emerald-200/80">Agilidade e capricho</p>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center lg:text-left">
+                                <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center flex-shrink-0 border border-emerald-400/20">
+                                    <i class="fa-solid fa-broom"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-white">Limpeza Total</p>
+                                    <p class="text-xs text-emerald-200/80">Remoção do lixo verde</p>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2 text-center lg:text-left">
+                                <div class="w-9 h-9 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center flex-shrink-0 border border-amber-400/20">
+                                    <i class="fa-solid fa-award"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-white">Fidelidade</p>
+                                    <p class="text-xs text-emerald-200/80">Vantagens exclusivas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Composição Fotográfica Moderna + Selos Flutuantes -->
+                    <div class="lg:col-span-5">
+                        <div class="relative mx-auto max-w-md lg:max-w-none">
+                            
+                            <!-- Selo Flutuante Superior Esquerdo: Remoção do Lixo Verde -->
+                            <div class="hidden sm:flex items-center gap-2.5 bg-white text-forest-900 px-4 py-2.5 rounded-2xl shadow-xl border border-emerald-100 absolute -top-5 -left-4 z-20">
+                                <div class="w-8 h-8 rounded-xl bg-emerald-100 text-forest-800 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-truck-pickup"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-extrabold leading-tight">Remoção Inclusa</p>
+                                    <p class="text-[11px] text-slate-500">Sem sujeira na calçada</p>
+                                </div>
+                            </div>
+
+                            <!-- Selo Flutuante Inferior Direito: Cartão Fidelidade -->
+                            <div class="hidden sm:flex items-center gap-2.5 bg-gradient-to-r from-amber-500 to-amber-600 text-forest-950 px-4 py-2.5 rounded-2xl shadow-xl border border-amber-300 absolute -bottom-5 -right-3 z-20">
+                                <div class="w-8 h-8 rounded-xl bg-forest-950/15 text-forest-950 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-crown"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-extrabold leading-tight">Cartão Fidelidade</p>
+                                    <p class="text-[11px] font-semibold text-forest-950/80">Vantagens exclusivas</p>
+                                </div>
+                            </div>
+
+                            <!-- Card Fotográfico Principal -->
+                            <div class="bg-white/95 backdrop-blur-md text-slate-800 rounded-3xl overflow-hidden shadow-2xl border border-white/30">
+                                <!-- Foto Contextual de Jardinagem e Poda -->
+                                <div class="relative h-60 sm:h-64 bg-forest-900 overflow-hidden">
+                                    <img src="servico-de-jardinagem.jpg" 
+                                         alt="Profissional realizando poda e manutenção de jardim bem cuidado" 
+                                         class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
+                                         onerror="this.style.display='none'; document.getElementById('hero-card-fallback').classList.remove('hidden');">
+                                    
+                                    <!-- Fallback elegante caso a imagem não carregue -->
+                                    <div id="hero-card-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-forest-800 to-forest-950 text-emerald-200 p-6 text-center">
+                                        <i class="fa-solid fa-seedling text-5xl mb-3 text-emerald-400"></i>
+                                        <p class="font-display font-bold text-lg text-white">Jardinagem JK</p>
+                                        <p class="text-xs text-emerald-200/80">Poda, Capina e Limpeza de Terrenos</p>
+                                    </div>
+
+                                    <!-- Gradiente inferior sutil sobre a foto -->
+                                    <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/70 to-transparent flex items-end p-4">
+                                        <span class="inline-flex items-center gap-1.5 bg-forest-900/90 backdrop-blur-sm text-emerald-200 text-xs font-bold px-3 py-1 rounded-full border border-emerald-400/30">
+                                            <i class="fa-solid fa-sun text-amber-400"></i>
+                                            Seg a Sex (Exceto dias de chuva)
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Conteúdo do Card -->
+                                <div class="p-6 sm:p-7">
+                                    <h2 class="font-display text-xl sm:text-2xl font-extrabold text-forest-900 mb-2">
+                                        Terreno com mato alto ou jardim precisando de poda?
+                                    </h2>
+                                    <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+                                        Cuidamos de quintais, lotes e áreas verdes com rapidez, acabamento impecável e recolhimento dos resíduos.
+                                    </p>
+
+                                    <div class="grid grid-cols-3 gap-2 mb-5 text-center">
+                                        <div class="p-2.5 rounded-xl bg-forest-50 border border-forest-100">
+                                            <i class="fa-solid fa-scissors text-forest-800 text-base mb-1"></i>
+                                            <p class="text-xs font-bold text-forest-900">Poda</p>
+                                        </div>
+                                        <div class="p-2.5 rounded-xl bg-forest-50 border border-forest-100">
+                                            <i class="fa-solid fa-seedling text-forest-600 text-base mb-1"></i>
+                                            <p class="text-xs font-bold text-forest-900">Capina</p>
+                                        </div>
+                                        <div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200/70">
+                                            <i class="fa-solid fa-recycle text-amber-600 text-base mb-1"></i>
+                                            <p class="text-xs font-bold text-amber-950">Limpeza</p>
+                                        </div>
+                                    </div>
+
+                                    <a href="#orcamento" 
+                                       class="w-full bg-forest-900 hover:bg-forest-800 text-white font-bold py-3.5 px-5 rounded-2xl text-center flex items-center justify-center gap-2 shadow-lg transition-all">
+                                        <span>Simular Orçamento em 30 Segundos</span>
+                                        <i class="fa-solid fa-arrow-down text-sm"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             3. SEÇÃO DE BENEFÍCIOS (DIFERENCIAIS COMPETITIVOS)
+        ====================================================================== -->
+        <section id="beneficios" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block text-forest-600 font-bold text-xs uppercase tracking-widest bg-forest-100/70 px-3.5 py-1.5 rounded-full mb-3">
+                        Por que escolher a Jardinagem JK
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-900">
+                        Mais do que cortar grama: entregamos tranquilidade e capricho
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-base sm:text-lg">
+                        Sabemos que você busca um serviço confiável, pontual e que não deixe sujeira para trás. Conheça nossos diferenciais:
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Benefício 1 -->
+                    <article class="bg-forest-50 rounded-3xl p-7 border border-emerald-900/10 hover:border-forest-600/40 hover:shadow-xl transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-forest-900 text-emerald-300 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-md">
+                            <i class="fa-solid fa-gauge-high"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-forest-900 mb-2.5">
+                            Serviço Rápido com Qualidade
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Agilidade desde o atendimento no WhatsApp até a entrega final. Executamos o trabalho com precisão, cuidado com suas plantas e ótimo acabamento.
+                        </p>
+                    </article>
+
+                    <!-- Benefício 2 -->
+                    <article class="bg-amber-50/60 rounded-3xl p-7 border border-amber-500/25 hover:border-amber-500/60 hover:shadow-xl transition-all duration-300 group relative overflow-hidden">
+                        <div class="absolute top-3 right-3 bg-amber-600 text-white text-[10px] font-extrabold uppercase px-2.5 py-0.5 rounded-full">
+                            Exclusivo
+                        </div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-600 text-white flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-md">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-forest-900 mb-2.5">
+                            Cartão Fidelidade
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Mantenha seu jardim sempre bonito pagando menos! Clientes recorrentes acumulam pontos e ganham descontos e serviços bônus especiais.
+                        </p>
+                    </article>
+
+                    <!-- Benefício 3 -->
+                    <article class="bg-forest-50 rounded-3xl p-7 border border-emerald-900/10 hover:border-forest-600/40 hover:shadow-xl transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-forest-800 text-emerald-200 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-md">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-forest-900 mb-2.5">
+                            Remoção do Lixo Verde
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Não se preocupe com montes de galhos, folhas ou mato cortado na calçada. Fazemos o ensacamento e a remoção completa dos resíduos vegetais.
+                        </p>
+                    </article>
+
+                    <!-- Benefício 4 -->
+                    <article class="bg-forest-50 rounded-3xl p-7 border border-emerald-900/10 hover:border-forest-600/40 hover:shadow-xl transition-all duration-300 group">
+                        <div class="w-14 h-14 rounded-2xl bg-forest-600 text-white flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform shadow-md">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-forest-900 mb-2.5">
+                            Atendimento no RS
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Atendimento acolhedor, transparente e com equipamentos profissionais adequados para residências, condomínios, chácaras e terrenos no Rio Grande do Sul.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             4. SEÇÃO DE SERVIÇOS (4 CARDS COM BOTÃO INDIVIDUAL WHATSAPP)
+        ====================================================================== -->
+        <section id="servicos" class="py-20 bg-forest-50 border-t border-emerald-900/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block text-forest-600 font-bold text-xs uppercase tracking-widest bg-forest-100 px-3.5 py-1.5 rounded-full mb-3">
+                        Nossas Especialidades
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-900">
+                        Soluções Completas em Jardinagem e Limpeza
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-base sm:text-lg">
+                        Escolha o serviço que você precisa e fale agora mesmo com nossa equipe pelo WhatsApp.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    <!-- Serviço 1: Poda de Árvores e Arbustos -->
+                    <article class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl border border-emerald-900/10 transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-2xl bg-forest-100 text-forest-800 flex items-center justify-center text-2xl">
+                                    <i class="fa-solid fa-tree"></i>
+                                </div>
+                                <span class="text-xs font-bold text-forest-600 bg-forest-50 px-3 py-1 rounded-full border border-forest-100">
+                                    Residencial e Comercial
+                                </span>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-forest-900 mb-3">
+                                Poda de Árvores e Arbustos
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                                Realizamos podas técnicas para manter a saúde, a estética e a segurança das suas plantas, evitando galhos em fiações, telhados ou muros.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Poda ornamental e modelagem de cercas-vivas</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Poda de limpeza e remoção de galhos secos</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Controle de altura e recolhimento dos galhos</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Poda%20de%20%C3%81rvores%20e%20Arbustos." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full bg-forest-900 hover:bg-forest-600 text-white font-bold py-3.5 px-5 rounded-xl text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Orçar Poda no WhatsApp</span>
+                        </a>
+                    </article>
+
+                    <!-- Serviço 2: Limpeza de Terrenos e Lotes -->
+                    <article class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl border border-emerald-900/10 transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-2xl bg-forest-100 text-forest-800 flex items-center justify-center text-2xl">
+                                    <i class="fa-solid fa-layer-group"></i>
+                                </div>
+                                <span class="text-xs font-bold text-forest-600 bg-forest-50 px-3 py-1 rounded-full border border-forest-100">
+                                    Lotes e Chácaras
+                                </span>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-forest-900 mb-3">
+                                Limpeza de Terrenos e Lotes
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                                Transformamos terrenos tomados pelo mato em áreas limpas, seguras e valorizadas, prontas para construção, venda ou lazer.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Corte e eliminação de mato alto e vegetação densa</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Retirada de entulhos vegetais e folhas acumuladas</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Prevenção contra animais peçonhentos e focos de insetos</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Limpeza%20de%20Terreno." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full bg-forest-900 hover:bg-forest-600 text-white font-bold py-3.5 px-5 rounded-xl text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Orçar Limpeza de Terreno</span>
+                        </a>
+                    </article>
+
+                    <!-- Serviço 3: Capina e Roçagem -->
+                    <article class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl border border-emerald-900/10 transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-2xl bg-forest-100 text-forest-800 flex items-center justify-center text-2xl">
+                                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i>
+                                </div>
+                                <span class="text-xs font-bold text-forest-600 bg-forest-50 px-3 py-1 rounded-full border border-forest-100">
+                                    Agilidade Total
+                                </span>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-forest-900 mb-3">
+                                Capina e Roçagem
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                                Capina manual e roçagem mecanizada para manter quintais, passeios, calçadas e áreas verdes sempre livres de ervas daninhas.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Capina de calçadas, pátios, pedras e canteiros</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Roçagem de áreas amplas, sítios e condomínios</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Rastelamento e remoção completa do resíduo cortado</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Capina%20e%20Ro%C3%A7agem." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full bg-forest-900 hover:bg-forest-600 text-white font-bold py-3.5 px-5 rounded-xl text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Orçar Capina e Roçagem</span>
+                        </a>
+                    </article>
+
+                    <!-- Serviço 4: Manutenção e Paisagismo -->
+                    <article class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl border border-emerald-900/10 transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-2xl bg-forest-100 text-forest-800 flex items-center justify-center text-2xl">
+                                    <i class="fa-solid fa-spa"></i>
+                                </div>
+                                <span class="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+                                    Válido no Cartão Fidelidade
+                                </span>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-forest-900 mb-3">
+                                Manutenção e Revitalização de Jardins
+                            </h3>
+                            <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                                Cuidado contínuo para que o jardim da sua casa ou empresa esteja sempre verde, florido e bem apresentado o ano inteiro.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Corte nivelado de gramados e acabamento de bordas</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Adubação, limpeza de canteiros e plantio de mudas</span>
+                                </li>
+                                <li class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-circle-check text-forest-600"></i>
+                                    <span>Planos periódicos com benefícios no Cartão Fidelidade</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20Manuten%C3%A7%C3%A3o%20de%20Jardim." 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="w-full bg-forest-900 hover:bg-forest-600 text-white font-bold py-3.5 px-5 rounded-xl text-center flex items-center justify-center gap-2 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Orçar Manutenção de Jardim</span>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             5. BANNER DESTAQUE: CARTÃO FIDELIDADE JARDINAGEM JK
+        ====================================================================== -->
+        <section id="fidelidade" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-forest-900 via-forest-800 to-forest-950 rounded-[2rem] p-8 sm:p-12 lg:p-14 text-white shadow-2xl relative overflow-hidden border border-amber-500/30">
+                    <!-- Brilho decorativo dourado -->
+                    <div class="absolute -top-20 -right-20 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="grid lg:grid-cols-12 gap-10 items-center relative z-10">
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-400/40 text-amber-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider">
+                                <i class="fa-solid fa-crown text-amber-400"></i>
+                                <span>Programa de Vantagens Exclusivo</span>
+                            </div>
+
+                            <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+                                Conheça o <span class="text-amber-400">Cartão Fidelidade</span> Jardinagem JK!
+                            </h2>
+
+                            <p class="text-emerald-50/90 text-base sm:text-lg leading-relaxed">
+                                Quem cuida do jardim regularmente merece recompensas! A cada serviço realizado com a <strong>Jardinagem JK</strong>, você carimba o seu Cartão Fidelidade e desbloqueia benefícios especiais:
+                            </p>
+
+                            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/10">
+                                    <p class="text-amber-400 font-extrabold text-lg mb-1">1º ao 4º Serviço</p>
+                                    <p class="text-xs text-emerald-100">Atendimento prioritário e remoção do lixo verde inclusa.</p>
+                                </div>
+                                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-2xl border border-white/10">
+                                    <p class="text-amber-400 font-extrabold text-lg mb-1">5º Serviço</p>
+                                    <p class="text-xs text-emerald-100">Desconto especial progressivo na manutenção ou poda.</p>
+                                </div>
+                                <div class="bg-amber-500/20 backdrop-blur-sm p-4 rounded-2xl border border-amber-400/40">
+                                    <p class="text-amber-300 font-extrabold text-lg mb-1">Cartão Completo</p>
+                                    <p class="text-xs text-white">Serviço bônus ou super desconto na próxima visita!</p>
+                                </div>
+                            </div>
+
+                            <div class="pt-3">
+                                <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Quero%20saber%20como%20funciona%20o%20Cart%C3%A3o%20Fidelidade%20e%20agendar%20meu%20primeiro%20servi%C3%A7o." 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="inline-flex items-center gap-3 bg-amber-500 hover:bg-amber-400 text-forest-950 font-extrabold py-4 px-7 rounded-2xl shadow-lg transition-all transform hover:-translate-y-0.5">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                    <span>Quero Garantir Meu Cartão Fidelidade</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Ilustração Visual do Cartão Fidelidade -->
+                        <div class="lg:col-span-5 flex justify-center">
+                            <div class="w-full max-w-sm bg-gradient-to-tr from-forest-950 via-forest-900 to-emerald-800 rounded-3xl p-6 sm:p-7 border-2 border-amber-400/60 shadow-2xl transform lg:rotate-2 hover:rotate-0 transition-transform">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div>
+                                        <span class="text-[10px] uppercase tracking-widest text-amber-300 font-bold block">Cliente VIP</span>
+                                        <h3 class="font-display text-xl font-extrabold text-white">Jardinagem JK</h3>
+                                    </div>
+                                    <div class="w-11 h-11 rounded-full bg-amber-500/20 border border-amber-400 flex items-center justify-center text-amber-300 text-lg">
+                                        <i class="fa-solid fa-leaf"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Selos do Cartão -->
+                                <div class="grid grid-cols-5 gap-2.5 mb-6">
+                                    <div class="aspect-square rounded-xl bg-emerald-500 text-forest-950 flex items-center justify-center font-bold shadow">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <div class="aspect-square rounded-xl bg-emerald-500 text-forest-950 flex items-center justify-center font-bold shadow">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <div class="aspect-square rounded-xl bg-emerald-500 text-forest-950 flex items-center justify-center font-bold shadow">
+                                        <i class="fa-solid fa-check"></i>
+                                    </div>
+                                    <div class="aspect-square rounded-xl bg-white/10 border border-dashed border-white/30 text-white/60 flex items-center justify-center text-xs font-bold">
+                                        4
+                                    </div>
+                                    <div class="aspect-square rounded-xl bg-amber-500 text-forest-950 flex items-center justify-center font-extrabold shadow" title="Prêmio!">
+                                        <i class="fa-solid fa-gift"></i>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center justify-between text-xs text-emerald-200 border-t border-white/15 pt-4">
+                                    <span>Rio Grande do Sul</span>
+                                    <span class="text-amber-300 font-bold">Jardinagem JK Doce</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             6. SEÇÃO DE PROVA SOCIAL (DEPOIMENTOS DE CLIENTES NO RS)
+        ====================================================================== -->
+        <section id="depoimentos" class="py-20 bg-forest-50 border-t border-emerald-900/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block text-forest-600 font-bold text-xs uppercase tracking-widest bg-forest-100 px-3.5 py-1.5 rounded-full mb-3">
+                        Prova Social
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forest-900">
+                        Quem Contrata a Jardinagem JK Recomenda
+                    </h2>
+                    <p class="text-slate-600 mt-4 text-base sm:text-lg">
+                        Veja a experiência real de moradores e proprietários do Rio Grande do Sul com nosso trabalho.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Depoimento 1 -->
+                    <article class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-900/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-500 text-sm mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed mb-6">
+                                "Meu terreno estava com o mato muito alto e precisava limpar rápido. A equipe da Jardinagem JK chegou no horário, capinou tudo com muito capricho e ainda recolheu todo o lixo verde. Ficou impecável!"
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-full bg-forest-900 text-emerald-300 font-bold flex items-center justify-center text-sm">
+                                RF
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-forest-900 text-sm">Rodrigo Fernandes</h3>
+                                <p class="text-xs text-slate-500">Proprietário de Terreno • RS</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Depoimento 2 -->
+                    <article class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-900/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-500 text-sm mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed mb-6">
+                                "Adorei a ideia do Cartão Fidelidade! Já fiz três manutenções no jardim da minha casa e a poda das árvores frutíferas. Atendimento super educado, rápido e preço justo."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-full bg-forest-800 text-emerald-200 font-bold flex items-center justify-center text-sm">
+                                CM
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-forest-900 text-sm">Camila Martins</h3>
+                                <p class="text-xs text-slate-500">Cliente Residencial • RS</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Depoimento 3 -->
+                    <article class="bg-white p-8 rounded-3xl shadow-sm border border-emerald-900/10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-500 text-sm mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-slate-700 text-sm sm:text-base italic leading-relaxed mb-6">
+                                "O diferencial para mim foi a remoção do lixo. Outros jardineiros cortavam e deixavam os montes na frente de casa. A Jardinagem JK deixou tudo limpo e varrido no mesmo dia."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3.5 pt-4 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-full bg-forest-600 text-white font-bold flex items-center justify-center text-sm">
+                                LS
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-forest-900 text-sm">Luciano da Silva</h3>
+                                <p class="text-xs text-slate-500">Morador • Rio Grande do Sul</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             7. SEÇÃO DE ORÇAMENTO RÁPIDO E CONTATO (INTEGRAÇÃO WHATSAPP)
+        ====================================================================== -->
+        <section id="contato" class="py-20 hero-gradient text-white relative overflow-hidden">
+            <div class="absolute inset-0 leaf-pattern opacity-10 pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid lg:grid-cols-12 gap-12 items-start">
+                    
+                    <!-- Informações de Contato -->
+                    <div class="lg:col-span-5 space-y-8">
+                        <div>
+                            <span class="inline-block text-emerald-300 font-bold text-xs uppercase tracking-widest bg-white/10 px-3.5 py-1.5 rounded-full mb-3">
+                                Fale Conosco
+                            </span>
+                            <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+                                Peça Seu Orçamento Agora Mesmo
+                            </h2>
+                            <p class="text-emerald-100/90 mt-4 text-base leading-relaxed">
+                                Preencha o formulário ao lado ou clique no nosso WhatsApp para falar diretamente com a equipe da <strong>Jardinagem JK</strong>. Respondemos rapidinho!
+                            </p>
+                        </div>
+
+                        <div class="space-y-5">
+                            <!-- WhatsApp / Telefone -->
+                            <div class="flex items-start gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xl flex-shrink-0">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-emerald-300">Telefone / WhatsApp</p>
+                                    <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." 
+                                       target="_blank" 
+                                       rel="noopener noreferrer"
+                                       class="text-lg sm:text-xl font-extrabold text-white hover:text-emerald-300 transition-colors">
+                                        +55 (47) 99175-0086
+                                    </a>
+                                    <p class="text-xs text-emerald-100/75 mt-0.5">Clique para iniciar conversa imediata</p>
+                                </div>
+                            </div>
+
+                            <!-- Região de Atendimento -->
+                            <div class="flex items-start gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xl flex-shrink-0">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-emerald-300">Área de Atendimento</p>
+                                    <p class="text-lg font-bold text-white">Rio Grande do Sul</p>
+                                    <p class="text-xs text-emerald-100/75 mt-0.5">Residências, terrenos, lotes e áreas comerciais</p>
+                                </div>
+                            </div>
+
+                            <!-- Horário de Funcionamento -->
+                            <div class="flex items-start gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-xl flex-shrink-0">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-amber-300">Horário de Funcionamento</p>
+                                    <p class="text-lg font-bold text-white">Segunda a Sexta-feira</p>
+                                    <p class="text-xs text-amber-200/90 mt-0.5">
+                                        <i class="fa-solid fa-cloud-rain mr-1"></i> Exceto em dias de chuva (para segurança da equipe)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Instagram -->
+                            <div class="flex items-start gap-4 bg-white/5 p-4 rounded-2xl border border-white/10">
+                                <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-300 flex items-center justify-center text-xl flex-shrink-0">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-pink-300">Acompanhe Nossos Trabalhos</p>
+                                    <a href="https://www.instagram.com/jardinagemJK/" 
+                                       target="_blank" 
+                                       rel="noopener noreferrer"
+                                       class="text-lg font-bold text-white hover:text-pink-300 transition-colors">
+                                        @jardinagemJK
+                                    </a>
+                                    <p class="text-xs text-emerald-100/75 mt-0.5">Veja fotos de antes e depois no Instagram</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulário Inteligente de Orçamento Rápido -->
+                    <div id="orcamento" class="lg:col-span-7">
+                        <div class="bg-white text-slate-800 rounded-3xl p-7 sm:p-10 shadow-2xl">
+                            <div class="mb-6">
+                                <span class="text-xs font-bold uppercase tracking-wider text-forest-600">Orçamento Sem Compromisso</span>
+                                <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-forest-900 mt-1">
+                                    Simulador de Agendamento Rápido
+                                </h3>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    Preencha os campos abaixo e enviaremos sua solicitação organizada diretamente para o nosso WhatsApp.
+                                </p>
+                            </div>
+
+                            <!-- Caixa de aviso amigável (substitui qualquer alert()) -->
+                            <div id="form-feedback" class="hidden mb-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm flex items-center gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-lg"></i>
+                                <span>Redirecionando para o WhatsApp da <strong>Jardinagem JK</strong> com seus dados preenchidos...</span>
+                            </div>
+
+                            <form id="whatsapp-quote-form" class="space-y-4">
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="cliente-nome" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                            Seu Nome *
+                                        </label>
+                                        <input type="text" id="cliente-nome" required placeholder="Ex: João da Silva" 
+                                               class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600 transition-all">
+                                    </div>
+
+                                    <div>
+                                        <label for="cliente-local" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                            Bairro / Cidade no RS *
+                                        </label>
+                                        <input type="text" id="cliente-local" required placeholder="Ex: Centro, Porto Alegre / RS" 
+                                               class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600 transition-all">
+                                    </div>
+                                </div>
+
+                                <div class="grid sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="cliente-servico" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                            Serviço Desejado *
+                                        </label>
+                                        <select id="cliente-servico" required 
+                                                class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600 transition-all">
+                                            <option value="Poda de Árvores e Arbustos">Poda de Árvores e Arbustos</option>
+                                            <option value="Limpeza de Terreno / Lote">Limpeza de Terreno / Lote</option>
+                                            <option value="Capina e Roçagem">Capina e Roçagem</option>
+                                            <option value="Manutenção de Jardim">Manutenção de Jardim</option>
+                                            <option value="Combo Completo (Limpeza + Poda + Remoção)">Combo Completo (Limpeza + Poda)</option>
+                                        </select>
+                                    </div>
+
+                                    <div>
+                                        <label for="cliente-remocao" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                            Precisa de remoção do lixo verde?
+                                        </label>
+                                        <select id="cliente-remocao" 
+                                                class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600 transition-all">
+                                            <option value="Sim, quero remoção completa">Sim, quero remoção completa</option>
+                                            <option value="Não, apenas o corte/poda">Não, apenas o corte/poda</option>
+                                            <option value="A avaliar no orçamento">A avaliar no orçamento</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="cliente-obs" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                        Tamanho aproximado do terreno ou observações
+                                    </label>
+                                    <textarea id="cliente-obs" rows="3" placeholder="Ex: Terreno de esquina com mato médio, ou 2 árvores no quintal para podar..." 
+                                              class="w-full px-4 py-3.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-forest-600 transition-all"></textarea>
+                                </div>
+
+                                <!-- Checkbox Cartão Fidelidade -->
+                                <label class="flex items-center gap-3 p-3.5 rounded-xl bg-amber-50 border border-amber-200/80 cursor-pointer">
+                                    <input type="checkbox" id="cliente-fidelidade" checked class="w-5 h-5 accent-amber-600 rounded">
+                                    <span class="text-xs sm:text-sm font-medium text-amber-950">
+                                        Quero participar do <strong>Cartão Fidelidade Jardinagem JK</strong> para ganhar vantagens nas próximas manutenções!
+                                    </span>
+                                </label>
+
+                                <button type="submit" 
+                                        class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-xl shadow-emerald-600/25 transition-all flex items-center justify-center gap-3 transform hover:-translate-y-0.5">
+                                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                                    <span>Enviar Pedido no WhatsApp Agora</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         8. RODAPÉ COMPLETO (FOOTER)
+    ====================================================================== -->
+    <footer class="bg-forest-950 text-emerald-100/75 pt-14 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Sobre a Empresa -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-forest-800 text-emerald-300 flex items-center justify-center font-bold border border-forest-600/40">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div>
+                            <span class="font-display text-lg font-extrabold text-white block leading-none">Jardinagem JK</span>
+                            <span class="text-[11px] text-emerald-400 font-medium">Jardinagem JK Doce</span>
+                        </div>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Serviços especializados de poda, limpeza de terrenos, capina, roçagem e jardinagem completa no Rio Grande do Sul. Qualidade, rapidez e compromisso com o seu espaço verde.
+                    </p>
+                </div>
+
+                <!-- Serviços Rápidos -->
+                <div>
+                    <h3 class="font-display text-white font-bold text-base mb-4">Serviços</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#servicos" class="hover:text-emerald-300 transition-colors">Poda de Árvores e Arbustos</a></li>
+                        <li><a href="#servicos" class="hover:text-emerald-300 transition-colors">Limpeza de Terrenos e Lotes</a></li>
+                        <li><a href="#servicos" class="hover:text-emerald-300 transition-colors">Capina e Roçagem</a></li>
+                        <li><a href="#servicos" class="hover:text-emerald-300 transition-colors">Remoção do Lixo Verde</a></li>
+                        <li><a href="#fidelidade" class="text-amber-300 hover:text-amber-200 transition-colors">Cartão Fidelidade JK</a></li>
+                    </ul>
+                </div>
+
+                <!-- Navegação -->
+                <div>
+                    <h3 class="font-display text-white font-bold text-base mb-4">Navegação</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-emerald-300 transition-colors">Início</a></li>
+                        <li><a href="#beneficios" class="hover:text-emerald-300 transition-colors">Nossos Diferenciais</a></li>
+                        <li><a href="#depoimentos" class="hover:text-emerald-300 transition-colors">Depoimentos de Clientes</a></li>
+                        <li><a href="#orcamento" class="hover:text-emerald-300 transition-colors">Solicitar Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato e Horário -->
+                <div>
+                    <h3 class="font-display text-white font-bold text-base mb-4">Atendimento</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-emerald-400 mt-1"></i>
+                            <span>Rio Grande do Sul</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 mt-1"></i>
+                            <a href="https://wa.me/5547991750086" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                                +55 (47) 99175-0086
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-brands fa-instagram text-pink-400 mt-1"></i>
+                            <a href="https://www.instagram.com/jardinagemJK/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                                @jardinagemJK
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-calendar-check text-amber-400 mt-1"></i>
+                            <span>Seg a Sex (Exceto dias de chuva)</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-100/50">
+                <p>&copy; 2026 Jardinagem JK (Jardinagem JK Doce). Todos os direitos reservados.</p>
+                <p>Poda • Capina • Limpeza de Terrenos • Rio Grande do Sul</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         9. BOTÃO FLUTUANTE DO WHATSAPP (CANTO INFERIOR DIREITO)
+    ====================================================================== -->
+    <a href="https://wa.me/5547991750086?text=Ol%C3%A1%2C%20Jardinagem%20JK!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Falar com Jardinagem JK no WhatsApp"
+       title="Agendar pelo WhatsApp"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl whatsapp-float transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- =====================================================================
+         10. JAVASCRIPT INTEGRADO (MENU MOBILE + ENVIO WHATSAPP)
+    ====================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Controle do Menu Mobile
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                if (isHidden) {
+                    menuIcon.classList.remove('fa-xmark');
+                    menuIcon.classList.add('fa-bars');
+                } else {
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-xmark');
+                }
+            }
+
+            if (menuBtn) {
+                menuBtn.addEventListener('click', toggleMenu);
+            }
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // 2. Formulário de Orçamento Rápido -> Abre WhatsApp com Mensagem Estruturada
+            const quoteForm = document.getElementById('whatsapp-quote-form');
+            const feedbackBox = document.getElementById('form-feedback');
+
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', function(event) {
+                    event.preventDefault();
+
+                    const nome = document.getElementById('cliente-nome').value.trim();
+                    const local = document.getElementById('cliente-local').value.trim();
+                    const servico = document.getElementById('cliente-servico').value;
+                    const remocao = document.getElementById('cliente-remocao').value;
+                    const obs = document.getElementById('cliente-obs').value.trim();
+                    const querFidelidade = document.getElementById('cliente-fidelidade').checked;
+
+                    // Monta a mensagem formatada para o WhatsApp
+                    let mensagem = `Olá, *Jardinagem JK*! Gostaria de solicitar um orçamento:\n\n`;
+                    mensagem += `👤 *Nome:* ${nome}\n`;
+                    mensagem += `📍 *Local (RS):* ${local}\n`;
+                    mensagem += `🌿 *Serviço:* ${servico}\n`;
+                    mensagem += `🚛 *Remoção de lixo verde:* ${remocao}\n`;
+                    
+                    if (obs) {
+                        mensagem += `📝 *Detalhes:* ${obs}\n`;
+                    }
+                    
+                    if (querFidelidade) {
+                        mensagem += `⭐ *Cartão Fidelidade:* Tenho interesse em participar!\n`;
+                    }
+
+                    const numeroWhatsApp = '5547991750086';
+                    const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+
+                    // Mostra feedback visual amigável
+                    if (feedbackBox) {
+                        feedbackBox.classList.remove('hidden');
+                    }
+
+                    // Abre o WhatsApp em nova aba
+                    window.open(urlWhatsApp, '_blank', 'noopener,noreferrer');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
